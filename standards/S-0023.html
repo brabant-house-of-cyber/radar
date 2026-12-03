@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NIST SP 800-218, Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities · Product Security Innovation Radar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../host/host.css">
+<link rel="stylesheet" href="../radar.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav" id="nav">
+    <a class="nav__logo" href="/radar/" aria-label="Brabant House of Cyber — home"><img src="../host/image-1.png" alt="Brabant House of Cyber"></a>
+    <nav class="nav__links">
+      <a class="active" href="/radar/#innovation">Innovation</a>
+      <a href="/radar/#talent">Talent</a>
+      <a href="/radar/#resilience">Resilience</a>
+      <a href="/radar/#about">About us</a>
+    </nav>
+    <div class="nav__spacer"></div>
+    <div class="nav__search">
+      <input type="search" placeholder="Search or ask a question…" aria-label="Search">
+      <svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+    </div>
+    <span class="nav__lang">EN <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 9l6 6 6-6"/></svg></span>
+    <a class="btn btn-primary" href="/radar/#contact">Contact us</a>
+    <button class="nav__burger" id="burger" aria-label="Menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</header>
+<div class="radar"><header class="radar-top"><a class="radar-home" href="../index.html">Product Security Innovation Radar</a><nav aria-label="Radar"><ul><li><a href="../index.html">Radar</a></li><li><a href="../business-problems/index.html">Business problems</a></li><li><a href="../themes/index.html">Themes</a></li><li><a href="../policy/index.html" aria-current="page">Regulations and standards</a></li><li><a href="../about.html">About</a></li></ul></nav></header><main><p class="radar-kicker">Standard</p><h1>NIST SP 800-218, Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities</h1><div class="radar-lead"><p>NIST SP 800-218 recommends the Secure Software Development Framework (SSDF), a core set of high-level practices for developing software securely that can be added to any model a producer follows for developing software.</p>
+</div><div class="radar-cols"><div class="radar-text"><section><h2>The document</h2><p>NIST Special Publication 800-218, published in February 2022, recommends version 1.1 of the SSDF, a core set of high-level practices for developing software securely that can be added to each model a producer follows for developing software<span class="radar-cite"><button type="button" popovertarget="note-1" aria-label="Reference 1: p. ii">1</button></span>. Following them should help software producers to release software with fewer vulnerabilities and to limit the harm when undetected or unaddressed vulnerabilities are exploited<span class="radar-cite"><button type="button" popovertarget="note-1" aria-label="Reference 1: p. ii">1</button></span>. The practices also address the root causes of vulnerabilities, to prevent them from recurring<span class="radar-cite"><button type="button" popovertarget="note-1" aria-label="Reference 1: p. ii">1</button></span>.</p>
+<p>Software acquirers can also use the framework's common vocabulary in communicating with suppliers during acquisition<span class="radar-cite"><button type="button" popovertarget="note-1" aria-label="Reference 1: p. ii">1</button></span>.</p>
+</section><section><h2>Business problems that cite it</h2><div class="radar-citing" data-kinds="requirement"><h3><a href="../business-problems/BP-0015.html">Answering for code written with AI assistants</a></h3><ul class="radar-places"><li>Requirement · PW.7; RV.3.3</li></ul><details><summary>Gaps</summary><ul class="radar-gaps"><li><a href="../gaps/G-0030.html"><svg class="radar-glyph" width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><path d="M-5 -5 L5 5 M-5 5 L5 -5" stroke="#1f5596" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg><span class="radar-row"><span class="radar-t">Checking that an AI-written specification says what was asked</span><span class="radar-sub">AI-assisted development · Known hard</span></span></a></li><li><a href="../gaps/G-0031.html"><svg class="radar-glyph" width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5.2" fill="#1f5596"/></svg><span class="radar-row"><span class="radar-t">Knowing whether formal verification makes AI-written code harder to exploit than testing and review</span><span class="radar-sub">AI-assisted development · Awaiting result</span></span></a></li><li><a href="../gaps/G-0032.html"><svg class="radar-glyph" width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5.2" fill="#1f5596"/></svg><span class="radar-row"><span class="radar-t">Keeping AI-written proofs checked as the code changes</span><span class="radar-sub">AI-assisted development · Needs prototype</span></span></a></li><li><a href="../gaps/G-0033.html"><svg class="radar-glyph" width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5.2" fill="#1f5596"/></svg><span class="radar-row"><span class="radar-t">Finding an AI assistant&#x27;s code after developers change it</span><span class="radar-sub">AI-assisted development · Needs prototype</span></span></a></li></ul></details></div><div class="radar-citing" data-kinds="framing"><h3><a href="../business-problems/BP-0035.html">Setting each product&#x27;s security spending at a level we can defend</a></h3><ul class="radar-places"><li>Framing · section 1, Introduction</li></ul><details><summary>Gaps</summary><ul class="radar-gaps"><li><a href="../gaps/G-0044.html"><svg class="radar-glyph" width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5.2" fill="#1f5596"/></svg><span class="radar-row"><span class="radar-t">Working out the security level a product needs</span><span class="radar-sub">Security requirements engineering · Needs proof of concept</span></span></a></li><li><a href="../gaps/G-0073.html"><svg class="radar-glyph" width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5.2" fill="#9e80d1"/></svg><span class="radar-row"><span class="radar-t">Sizing a product&#x27;s security budget</span><span class="radar-sub">Security economics · Needs proof of concept</span></span></a></li><li><a href="../gaps/G-0074.html"><svg class="radar-glyph" width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5.2" fill="#9e80d1"/></svg><span class="radar-row"><span class="radar-t">Knowing which security choices will be locked in after launch</span><span class="radar-sub">Security governance · Needs proof of concept</span></span></a></li><li><a href="../gaps/G-0076.html"><svg class="radar-glyph" width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5.2" fill="#9e80d1"/></svg><span class="radar-row"><span class="radar-t">The business a security capability could bring</span><span class="radar-sub">Security economics · Needs proof of concept</span></span></a></li><li><a href="../gaps/G-0078.html"><svg class="radar-glyph" width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5.2" fill="#9e80d1"/></svg><span class="radar-row"><span class="radar-t">Adding up what reacting costs for one product</span><span class="radar-sub">Security economics · Needs proof of concept</span></span></a></li><li><a href="../gaps/G-0083.html"><svg class="radar-glyph" width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5.2" fill="#9e80d1"/></svg><span class="radar-row"><span class="radar-t">Valuing a built-in secret by how hard it is to get out</span><span class="radar-sub">Security economics · Needs proof of concept</span></span></a></li></ul></details></div></section><script src="../radar.js" defer></script><section class="radar-references"><details class="radar-fold" open><summary><h2>References</h2></summary><ol><li id="ref-1"><span>Murugiah Souppaya, Karen Scarfone, Donna Dodson</span> <span>(2022)</span> <a href="https://doi.org/10.6028/NIST.SP.800-218"><cite>Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities</cite></a> <span>NIST SP 800-218</span> <span>National Institute of Standards and Technology</span> <span class="radar-places">Cited: p. ii</span></li></ol></details></section><div class="radar-note" popover id="note-1"><div><p><span>Murugiah Souppaya, Karen Scarfone, Donna Dodson</span> <span>(2022)</span> <a href="https://doi.org/10.6028/NIST.SP.800-218"><cite>Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities</cite></a> <span>NIST SP 800-218</span> <span>National Institute of Standards and Technology</span></p><p class="radar-places">p. ii</p></div><button type="button" popovertarget="note-1" popovertargetaction="hide">Close</button></div></div><aside class="radar-side"><dl class="radar-facts"><dt>Designation</dt><dd>NIST SP 800-218</dd><dt>Edition</dt><dd>1.1 (2022-02)</dd><dt>Publisher</dt><dd>National Institute of Standards and Technology (NIST)</dd><dt>Standard status</dt><dd>current</dd><dt>Assessed on</dt><dd>2026-11-09</dd><dt>Document</dt><dd><span>Murugiah Souppaya, Karen Scarfone, Donna Dodson</span> <span>(2022)</span> <a href="https://doi.org/10.6028/NIST.SP.800-218"><cite>Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities</cite></a> <span>NIST SP 800-218</span> <span>National Institute of Standards and Technology</span></dd></dl><p><a class="radar-button" href="../index.html#reference=S-0023">Show on the radar</a></p></aside></div><p class="radar-foot">S-0023 · Reviewed 2026-11-10</p><script src="../fold.js" defer></script></main></div>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="../host/image-2.png" alt="Brabant House of Cyber">
+        <p>An innovation coalition of industry, education and government, working together for a safer digital future for Brabant.</p>
+      </div>
+      <div class="footer-col"><h5>Pillars</h5><ul>
+        <li><a href="/radar/#innovation">Innovation</a></li>
+        <li><a href="/radar/#talent">Talent</a></li>
+        <li><a href="/radar/#resilience">Resilience</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Innovation</h5><ul>
+        <li><a href="../index.html">Product Security Radar</a></li>
+        <li><a href="/radar/#innovation">Transition Handbook</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>About</h5><ul>
+        <li><a href="/radar/#about">About BHoC</a></li>
+        <li><a href="/radar/#governance">Governance</a></li>
+        <li><a href="/radar/#contact">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Legal</h5><ul>
+        <li><a href="/radar/">Privacy statement</a></li>
+        <li><a href="/radar/">Terms of use</a></li>
+        <li><a href="/radar/">Accessibility</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Brabant House of Cyber. An initiative of BOM, Province of Noord-Brabant, TNO, TU/e and partners.</span>
+    </div>
+  </div>
+</footer>
+<script src="../host/host.js" defer></script>
+</body>
+</html>
