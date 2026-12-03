@@ -6,7 +6,8 @@
   'use strict';
   var SVG = 'http://www.w3.org/2000/svg';
   var COLLAPSE = 3, SIDE = 10;
-  var NAVY = '#061A33', STEEL = '#5F6E7D';
+  // Colours are the custom properties of radar.css, where their values are set (#88).
+  var NAVY = 'var(--radar-ink)', STEEL = 'var(--radar-muted)', PAPER = 'var(--radar-paper)';
 
   function h(tag, props) {
     var svg = /^(svg|g|a:svg|circle|path|text|title|line)$/.test(tag);
@@ -14,6 +15,8 @@
     Object.keys(props || {}).forEach(function (k) {
       if (k === 'text') node.textContent = props[k];
       else if (k.slice(0, 2) === 'on') node.addEventListener(k.slice(2), props[k]);
+      // A colour that is a custom property goes into the style: not every browser takes var() in an SVG attribute.
+      else if ((k === 'fill' || k === 'stroke') && /^var\(/.test(props[k])) node.style.setProperty(k, props[k]);
       else if (props[k] !== null && props[k] !== undefined && props[k] !== false) node.setAttribute(k, props[k]);
     });
     for (var i = 2; i < arguments.length; i++) {
@@ -161,7 +164,7 @@
   // --- drawing ---
   function shape(kind, colour, size) {
     if (kind === 'cross') return h('path', { d: 'M-5 -5 L5 5 M-5 5 L5 -5', stroke: colour, 'stroke-width': 2.4, 'stroke-linecap': 'round', fill: 'none' });
-    if (kind === 'closed') return h('circle', { r: 4.4, fill: '#ffffff', stroke: colour, 'stroke-width': 1.8 });
+    if (kind === 'closed') return h('circle', { r: 4.4, fill: PAPER, stroke: colour, 'stroke-width': 1.8 });
     return h('circle', { r: size || 5.2, fill: colour });
   }
   function glyph(id) {
@@ -230,9 +233,9 @@
         }
         chosenAreas[m.area] = true;
         var colour = ink[m.category] || NAVY;
-        var body = h('g', { transform: at }, h('circle', { r: 13, fill: '#ffffff', opacity: 0 }));
+        var body = h('g', { transform: at }, h('circle', { r: 13, fill: PAPER, opacity: 0 }));
         if (m.kind === 'count') {
-          body.appendChild(h('circle', { r: 10, fill: '#ffffff', stroke: colour, 'stroke-width': 2 }));
+          body.appendChild(h('circle', { r: 10, fill: PAPER, stroke: colour, 'stroke-width': 2 }));
           body.appendChild(h('text', { x: 0, y: 0.5, 'text-anchor': 'middle', 'dominant-baseline': 'middle', 'font-size': 10.5, 'font-weight': 700, fill: NAVY, text: String(m.gaps.length) }));
         } else body.appendChild(shape(m.shape, colour));
         var one = m.gaps.length === 1;
@@ -246,7 +249,7 @@
     // The code of an area with a selected gap is drawn strongly.
     [].forEach.call(picture.querySelectorAll('text[data-area]'), function (t) {
       var strong = sel && chosenAreas[t.getAttribute('data-area')];
-      t.setAttribute('font-weight', strong ? 700 : 600); t.setAttribute('fill', strong ? NAVY : STEEL);
+      t.setAttribute('font-weight', strong ? 700 : 600); t.style.setProperty('fill', strong ? NAVY : STEEL);
     });
   }
 
