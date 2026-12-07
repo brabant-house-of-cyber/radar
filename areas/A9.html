@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A9 Confidential computing · Product Security Innovation Radar</title>
-<link rel="stylesheet" href="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/app.css?ver=0.0.1">
-<link rel="icon" href="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/ico/favicon.ico">
+<link rel="stylesheet" href="../host/theme.css">
+<link rel="icon" href="../host/favicon.ico">
 <link rel="stylesheet" href="../host/host.css">
 <link rel="stylesheet" href="../radar.css">
 </head>
@@ -75,7 +75,7 @@
 					<div class="c-header__nav">
 
 						<ul id="menu-main-nav" class="v-nav v-nav--level-0 v-nav--header"><li id="menu-item-123" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--home v-nav__item--123"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/">Home</a></li>
-<li id="menu-item-446" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--current v-nav__item--page v-nav__item--page-311 v-nav__item--446"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/" aria-current="page">Innovation</a></li>
+<li id="menu-item-446" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--current v-nav__item--page v-nav__item--page-311 v-nav__item--446"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/" aria-current="true">Innovation</a></li>
 <li id="menu-item-126" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--126"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/talent/">Talent</a></li>
 <li id="menu-item-125" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--125"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/resilience/">Resilience</a></li>
 <li id="menu-item-127" class="v-nav__item v-nav__item--type-custom v-nav__item--object-custom v-nav__item--127"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/#contact">Contact</a></li>
@@ -90,7 +90,7 @@
 
 	</header>
 <div class="c-main" id="main">
-<div class="radar"><header class="radar-top"><a class="radar-home" href="../index.html">Product Security Innovation Radar</a><nav aria-label="Radar"><ul><li><a href="../index.html">Radar</a></li><li><a href="../business-problems/index.html">Business problems</a></li><li><a href="../themes/index.html">Themes</a></li><li><a href="../policy/index.html">Regulations and standards</a></li><li><a href="../about.html">About</a></li></ul></nav></header><main><p class="radar-kicker"><span class="radar-dot" style="background:var(--radar-cat-a)"></span>Capability area A9 · <a href="../categories/A.html">Secure product design</a></p><h1>Confidential computing</h1><div class="radar-lead"><p>Confidential computing covers protecting code and data while they are being processed. The processing takes place in an execution environment that hardware isolates from the rest of the platform, and from the platform's owner or operator. It also covers the attestation of such an environment, by which it proves to a remote party what it runs before that party entrusts it with data, keys or a workload.</p>
+<div class="radar"><header class="radar-top"><a class="radar-home" href="../index.html">Product Security Innovation Radar</a><nav aria-label="Radar"><ul><li><a href="../index.html">Gaps</a></li><li><a href="../business-problems/index.html">Business problems</a></li><li><a href="../themes/index.html">Themes</a></li><li><a href="../policy/index.html">Regulations and standards</a></li><li><a href="../about.html">About</a></li></ul></nav></header><main><p class="radar-kicker"><span class="radar-dot" style="background:var(--radar-cat-a)"></span>Capability area A9 · <a href="../categories/A.html">Secure product design</a></p><h1>Confidential computing</h1><div class="radar-lead"><p>Confidential computing covers protecting code and data while they are being processed. The processing takes place in an execution environment that hardware isolates from the rest of the platform, and from the platform's owner or operator. It also covers the attestation of such an environment, by which it proves to a remote party what it runs before that party entrusts it with data, keys or a workload.</p>
 </div><nav class="radar-contents" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#description">Description</a></li><li><a href="#what-is-known">What is known</a></li><li><a href="#relevant-technologies">Relevant Technologies</a></li><li><a href="#recent-developments-incidents">Recent Developments / Incidents</a></li><li><a href="#related-capability-areas">Related capability areas</a></li><li><a href="#references">References</a></li><li><a href="#gaps-in-this-area">Gaps in this area</a></li><li><a href="#gaps-that-touch-it">Gaps that touch it</a></li></ul></nav><div class="radar-cols"><div class="radar-text"><section><h2 id="description">Description</h2><p>Data can be protected while it is stored and while it is sent, by encrypting it. To be used, it has to be decrypted, and then whoever controls the device can usually read it. Confidential computing aims to protect data during that step as well. The chip sets aside a protected place where code runs and data is handled, and aims to limit access to it by the rest of the device, including its operating system and the person or company that controls it. A product can need this in two directions. A phone or a payment terminal keeps its payment keys in such a place, where the apps and the operating system beside it cannot read them. A manufacturer may also put a valuable model or a licence check on a device sold to a customer, and protect it there against copying by that customer. In the other direction, a customer may run its own workload on a platform that the manufacturer or a cloud provider operates, and want that operator kept out. The party that hands over the code or data is often far away. Before it hands anything over, it needs a way to check which hardware the protected place runs on and which code runs in it. That check is called attestation, and it is part of the area.</p>
 <p>The area calls on processor and chip architecture, firmware and operating-system engineering, and applied cryptography, for the keys that lock the protected data and sign the proof the environment gives. It also needs protocol design, for that proof and for handing over keys once it is accepted. A manufacturer seldom designs such hardware itself. It chooses chips that have it, and designs its software and services to use them correctly.</p>
 </section><section><h2 id="what-is-known">What is known</h2><p>The field rests on two definitions that differ on whether attestation is required, on surveys of the designs, on an IETF architecture for attestation, and on the threat models that chip vendors publish.</p>
@@ -198,7 +198,6 @@
 
 	</footer>
 </div>
-<script type="module" src="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/app.js?ver=0.0.1"></script>
 <script src="../host/host.js"></script>
 </body>
 </html>

@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Moving products to a new boot key after a leak or with no spare keys left · Product Security Innovation Radar</title>
-<link rel="stylesheet" href="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/app.css?ver=0.0.1">
-<link rel="icon" href="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/ico/favicon.ico">
+<link rel="stylesheet" href="../host/theme.css">
+<link rel="icon" href="../host/favicon.ico">
 <link rel="stylesheet" href="../host/host.css">
 <link rel="stylesheet" href="../radar.css">
 </head>
@@ -75,7 +75,7 @@
 					<div class="c-header__nav">
 
 						<ul id="menu-main-nav" class="v-nav v-nav--level-0 v-nav--header"><li id="menu-item-123" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--home v-nav__item--123"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/">Home</a></li>
-<li id="menu-item-446" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--current v-nav__item--page v-nav__item--page-311 v-nav__item--446"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/" aria-current="page">Innovation</a></li>
+<li id="menu-item-446" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--current v-nav__item--page v-nav__item--page-311 v-nav__item--446"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/" aria-current="true">Innovation</a></li>
 <li id="menu-item-126" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--126"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/talent/">Talent</a></li>
 <li id="menu-item-125" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--125"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/resilience/">Resilience</a></li>
 <li id="menu-item-127" class="v-nav__item v-nav__item--type-custom v-nav__item--object-custom v-nav__item--127"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/#contact">Contact</a></li>
@@ -90,7 +90,7 @@
 
 	</header>
 <div class="c-main" id="main">
-<div class="radar"><header class="radar-top"><a class="radar-home" href="../index.html">Product Security Innovation Radar</a><nav aria-label="Radar"><ul><li><a href="../index.html">Radar</a></li><li><a href="../business-problems/index.html">Business problems</a></li><li><a href="../themes/index.html">Themes</a></li><li><a href="../policy/index.html">Regulations and standards</a></li><li><a href="../about.html">About</a></li></ul></nav></header><main><p class="radar-kicker">Research gap</p><h1>Moving products to a new boot key after a leak or with no spare keys left</h1><div class="radar-lead"><p>Once a boot key has leaked or the spare keys are used up, a manufacturer cannot move its products in the field to a new boot key without risking that some of them no longer start or still accept the old key.</p>
+<div class="radar"><header class="radar-top"><a class="radar-home" href="../index.html">Product Security Innovation Radar</a><nav aria-label="Radar"><ul><li><a href="../index.html" aria-current="page">Gaps</a></li><li><a href="../business-problems/index.html">Business problems</a></li><li><a href="../themes/index.html">Themes</a></li><li><a href="../policy/index.html">Regulations and standards</a></li><li><a href="../about.html">About</a></li></ul></nav></header><main><p class="radar-kicker">Research gap</p><h1>Moving products to a new boot key after a leak or with no spare keys left</h1><div class="radar-lead"><p>Once a boot key has leaked or the spare keys are used up, a manufacturer cannot move its products in the field to a new boot key without risking that some of them no longer start or still accept the old key.</p>
 </div><nav class="radar-contents" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#example">Example</a></li><li><a href="#what-this-enables">What this enables</a></li><li><a href="#what-is-known">What is known</a></li><li><a href="#current-assessment">Current assessment</a></li><li><a href="#references">References</a></li><li><a href="#further-reading">Further reading</a></li><li><a href="#neighbouring-gaps">Neighbouring gaps</a></li></ul></nav><div class="radar-cols"><div class="radar-text"><section class="radar-example"><h2 id="example">Example</h2><p>A maker of industrial gateways builds them around a processor that checks the first firmware it starts against one of four public keys. Their hashes were burnt into fuses in the processor when each gateway was made, and cannot be changed. The maker signs its firmware with the first key and keeps the other three offline as spares. About forty thousand gateways are installed in customers' plants, and the maker supports them for fifteen years.</p>
 <p>In the eighth year, the private half of the first key turns up in data stolen from a contractor that ran the maker's build servers. Anyone who has it can now sign firmware that every gateway will start. The engineers release an update signed with the second key. Once a gateway runs it, the update burns a fuse in the processor, after which the processor never accepts the first key again.</p>
 <p>Most gateways take the update within a month. Several thousand stand in plants that install updates only during their annual shutdown, and a few hundred have no network connection at all, so for months or years they go on starting firmware signed with the leaked key. The gateways that were updated have two spare keys left for the seven years of support that remain.</p>
@@ -182,7 +182,6 @@
 
 	</footer>
 </div>
-<script type="module" src="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/app.js?ver=0.0.1"></script>
 <script src="../host/host.js"></script>
 </body>
 </html>

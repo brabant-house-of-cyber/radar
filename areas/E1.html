@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>E1 Secure updates · Product Security Innovation Radar</title>
-<link rel="stylesheet" href="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/app.css?ver=0.0.1">
-<link rel="icon" href="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/ico/favicon.ico">
+<link rel="stylesheet" href="../host/theme.css">
+<link rel="icon" href="../host/favicon.ico">
 <link rel="stylesheet" href="../host/host.css">
 <link rel="stylesheet" href="../radar.css">
 </head>
@@ -75,7 +75,7 @@
 					<div class="c-header__nav">
 
 						<ul id="menu-main-nav" class="v-nav v-nav--level-0 v-nav--header"><li id="menu-item-123" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--home v-nav__item--123"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/">Home</a></li>
-<li id="menu-item-446" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--current v-nav__item--page v-nav__item--page-311 v-nav__item--446"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/" aria-current="page">Innovation</a></li>
+<li id="menu-item-446" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--current v-nav__item--page v-nav__item--page-311 v-nav__item--446"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/" aria-current="true">Innovation</a></li>
 <li id="menu-item-126" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--126"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/talent/">Talent</a></li>
 <li id="menu-item-125" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--125"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/resilience/">Resilience</a></li>
 <li id="menu-item-127" class="v-nav__item v-nav__item--type-custom v-nav__item--object-custom v-nav__item--127"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/#contact">Contact</a></li>
@@ -90,7 +90,7 @@
 
 	</header>
 <div class="c-main" id="main">
-<div class="radar"><header class="radar-top"><a class="radar-home" href="../index.html">Product Security Innovation Radar</a><nav aria-label="Radar"><ul><li><a href="../index.html">Radar</a></li><li><a href="../business-problems/index.html">Business problems</a></li><li><a href="../themes/index.html">Themes</a></li><li><a href="../policy/index.html">Regulations and standards</a></li><li><a href="../about.html">About</a></li></ul></nav></header><main><p class="radar-kicker"><span class="radar-dot" style="background:var(--radar-cat-e)"></span>Capability area E1 · <a href="../categories/E.html">Post-deployment</a></p><h1>Secure updates</h1><div class="radar-lead"><p>Secure updates bring a change the manufacturer has approved, such as a security fix, to products already in the field and install it there. Each product accepts only an authentic change meant for it and can recover when installation fails, and the rollout keeps one faulty or misused update from disabling many products at once.</p>
+<div class="radar"><header class="radar-top"><a class="radar-home" href="../index.html">Product Security Innovation Radar</a><nav aria-label="Radar"><ul><li><a href="../index.html">Gaps</a></li><li><a href="../business-problems/index.html">Business problems</a></li><li><a href="../themes/index.html">Themes</a></li><li><a href="../policy/index.html">Regulations and standards</a></li><li><a href="../about.html">About</a></li></ul></nav></header><main><p class="radar-kicker"><span class="radar-dot" style="background:var(--radar-cat-e)"></span>Capability area E1 · <a href="../categories/E.html">Post-deployment</a></p><h1>Secure updates</h1><div class="radar-lead"><p>Secure updates bring a change the manufacturer has approved, such as a security fix, to products already in the field and install it there. Each product accepts only an authentic change meant for it and can recover when installation fails, and the rollout keeps one faulty or misused update from disabling many products at once.</p>
 </div><nav class="radar-contents" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#description">Description</a></li><li><a href="#what-is-known">What is known</a></li><li><a href="#relevant-technologies">Relevant Technologies</a></li><li><a href="#recent-developments-incidents">Recent Developments / Incidents</a></li><li><a href="#related-capability-areas">Related capability areas</a></li><li><a href="#references">References</a></li><li><a href="#gaps-in-this-area">Gaps in this area</a></li><li><a href="#gaps-that-touch-it">Gaps that touch it</a></li></ul></nav><div class="radar-cols"><div class="radar-text"><section><h2 id="description">Description</h2><p>Most products a manufacturer sells today run software, and that software keeps changing after the sale. A security fix, a new feature, a changed setting or new detection rules for a security product must all be sent to products that customers already have, sometimes millions of them and often in places nobody can easily visit. Secure updates are how the manufacturer gets such a change onto those products and installed. The field matters because the update path cuts both ways. It is the main way to repair a product once it is in use. It is also a direct way to harm many products at once. A faulty update can spread across a fleet before anyone notices, and so can an update that an attacker has signed with stolen keys. And an installation that fails halfway can leave a product unable to start. A product that can no longer be updated safely can no longer be kept secure.</p>
 <p>The work calls on several disciplines. Embedded and boot engineers build the software on the product that checks an update before installing it and returns to the old version when installation fails. Specialists in cryptography and key management decide who may sign which update, and protect those keys for as long as the products are in use. Release and operations engineers run the rollout across a fleet of products and follow what happened on each one. Where an update interrupts a physical function, as in a car, a machine or a medical device, safety engineers decide when installing is safe. And because in many sectors the customer decides when an update goes in, the field also needs people who know how customers run the products they have bought.</p>
 </section><section><h2 id="what-is-known">What is known</h2><p>The field rests on mechanism specifications and on sector regimes. Mechanism specifications say what a product and the system that updates it must do so that the product accepts only an authentic update meant for it. Sector regimes say what a manufacturer must offer and what processes it must have, each for its own kind of product.</p>
@@ -209,7 +209,6 @@
 
 	</footer>
 </div>
-<script type="module" src="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/app.js?ver=0.0.1"></script>
 <script src="../host/host.js"></script>
 </body>
 </html>

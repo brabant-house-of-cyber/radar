@@ -1,3 +1,3 @@
-/* The radar inside the host's WordPress shell (#88). Their stylesheet is linked live; this is ours. */
+/* The radar inside the host's WordPress shell (#88). Their stylesheet is theme.css; this is ours. */
 /* Their header is fixed; their own pages leave room for it in a hero section, which the radar has not. */
 .c-main { padding-top: var(--base-header-height, 80px); }

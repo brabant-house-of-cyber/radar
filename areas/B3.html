@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>B3 Secure development practices · Product Security Innovation Radar</title>
-<link rel="stylesheet" href="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/app.css?ver=0.0.1">
-<link rel="icon" href="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/ico/favicon.ico">
+<link rel="stylesheet" href="../host/theme.css">
+<link rel="icon" href="../host/favicon.ico">
 <link rel="stylesheet" href="../host/host.css">
 <link rel="stylesheet" href="../radar.css">
 </head>
@@ -75,7 +75,7 @@
 					<div class="c-header__nav">
 
 						<ul id="menu-main-nav" class="v-nav v-nav--level-0 v-nav--header"><li id="menu-item-123" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--home v-nav__item--123"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/">Home</a></li>
-<li id="menu-item-446" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--current v-nav__item--page v-nav__item--page-311 v-nav__item--446"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/" aria-current="page">Innovation</a></li>
+<li id="menu-item-446" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--current v-nav__item--page v-nav__item--page-311 v-nav__item--446"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/" aria-current="true">Innovation</a></li>
 <li id="menu-item-126" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--126"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/talent/">Talent</a></li>
 <li id="menu-item-125" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--125"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/resilience/">Resilience</a></li>
 <li id="menu-item-127" class="v-nav__item v-nav__item--type-custom v-nav__item--object-custom v-nav__item--127"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/#contact">Contact</a></li>
@@ -90,7 +90,7 @@
 
 	</header>
 <div class="c-main" id="main">
-<div class="radar"><header class="radar-top"><a class="radar-home" href="../index.html">Product Security Innovation Radar</a><nav aria-label="Radar"><ul><li><a href="../index.html">Radar</a></li><li><a href="../business-problems/index.html">Business problems</a></li><li><a href="../themes/index.html">Themes</a></li><li><a href="../policy/index.html">Regulations and standards</a></li><li><a href="../about.html">About</a></li></ul></nav></header><main><p class="radar-kicker"><span class="radar-dot" style="background:var(--radar-cat-b)"></span>Capability area B3 · <a href="../categories/B.html">Secure development</a></p><h1>Secure development practices</h1><div class="radar-lead"><p>Secure development practices are how engineers write and review a product's code and configuration so that fewer vulnerabilities get in. Among them are secure coding rules, code review and automated checks on each change, and keeping secrets such as keys and passwords out of the code, including finding those that get in.</p>
+<div class="radar"><header class="radar-top"><a class="radar-home" href="../index.html">Product Security Innovation Radar</a><nav aria-label="Radar"><ul><li><a href="../index.html">Gaps</a></li><li><a href="../business-problems/index.html">Business problems</a></li><li><a href="../themes/index.html">Themes</a></li><li><a href="../policy/index.html">Regulations and standards</a></li><li><a href="../about.html">About</a></li></ul></nav></header><main><p class="radar-kicker"><span class="radar-dot" style="background:var(--radar-cat-b)"></span>Capability area B3 · <a href="../categories/B.html">Secure development</a></p><h1>Secure development practices</h1><div class="radar-lead"><p>Secure development practices are how engineers write and review a product's code and configuration so that fewer vulnerabilities get in. Among them are secure coding rules, code review and automated checks on each change, and keeping secrets such as keys and passwords out of the code, including finding those that get in.</p>
 </div><nav class="radar-contents" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#description">Description</a></li><li><a href="#what-is-known">What is known</a></li><li><a href="#relevant-technologies">Relevant Technologies</a></li><li><a href="#recent-developments-incidents">Recent Developments / Incidents</a></li><li><a href="#related-capability-areas">Related capability areas</a></li><li><a href="#references">References</a></li><li><a href="#gaps-that-touch-it">Gaps that touch it</a></li></ul></nav><div class="radar-cols"><div class="radar-text"><section><h2 id="description">Description</h2><p>Many vulnerabilities in a product start as small mistakes in its code. A program uses an input without checking it, or a developer leaves a password in a file. Secure development practices are the everyday habits and tools that keep such mistakes out. A team agrees on rules for how code is written in its languages, and on which constructs it never uses. Another engineer reads each change before it is accepted. Tools check each change automatically for known kinds of mistake, and for keys and passwords that should never be in the code at all. The practices apply to whatever the product is built from as code, including its configuration and, for a chip or a circuit, the code that describes the hardware.</p>
 <p>For a manufacturer, these practices keep vulnerabilities out of the product while it is being written, before it leaves the factory. A mistake caught while the code is written costs a short fix. The same mistake in a product already sold can mean a security update for every unit in the field, and some products stay in use for decades. The work calls first on software engineers who know their languages and tools well, including the weak points of each language. Security engineers bring knowledge of how attackers exploit coding mistakes. For embedded products, the work needs engineers who know the limits of small processors and real-time systems. In sectors such as automotive and medical devices, it uses the coding rules of safety engineering. Training developers in secure coding is part of the expertise the area needs.</p>
 </section><section><h2 id="what-is-known">What is known</h2><p>The process standards for secure product development make secure coding a defined step, and they agree on its core. The manufacturer keeps a written secure coding standard and reviews the code against it, in part with tools. The standard for road vehicles adds the choice of programming language, on which government agencies go further. A standard for consumer devices and government guidance add keeping secrets out of source code.</p>
@@ -200,7 +200,6 @@
 
 	</footer>
 </div>
-<script type="module" src="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/app.js?ver=0.0.1"></script>
 <script src="../host/host.js"></script>
 </body>
 </html>

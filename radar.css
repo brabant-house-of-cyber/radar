@@ -30,6 +30,13 @@
 .radar a { color: var(--radar-ink); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .radar a:focus-visible, .radar summary:focus-visible { outline: 3px solid var(--radar-ink); outline-offset: 2px; }
 .radar h1 { margin: 10px 0 0; max-width: 900px; font-size: 2.1rem; line-height: 1.15; font-weight: 700; overflow-wrap: break-word; }
+/* The home page's opening, for a first visit: beside its heading where there is room, below it where not (#197). */
+.radar .radar-intro { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 48px; }
+.radar .radar-intro h1 { flex: none; }
+.radar .radar-opening { flex: 1 1 420px; max-width: 760px; margin-top: 10px; }
+.radar .radar-opening p { margin: 0; }
+.radar .radar-opening ul { display: flex; flex-wrap: wrap; gap: 0 24px; list-style: none; margin: 4px 0 0; padding: 0; font-weight: 600; }
+.radar .radar-opening li a { display: inline-flex; align-items: center; min-height: 44px; }
 .radar h2 { margin: 40px 0 10px; font-size: 1.3rem; line-height: 1.25; }
 .radar h3 { margin: 28px 0 8px; font-size: 1rem; }
 .radar p { margin: 0 0 14px; }

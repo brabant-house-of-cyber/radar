@@ -1,13 +1,11 @@
-/* The radar inside the host's WordPress shell (#88). Their script is linked live; this is ours.
-   It sets the classes their inline script sets on their own pages, and works the menu and the
-   header on scroll when their script did not run (it runs only on their own domain). */
+/* The radar inside the host's WordPress shell (#88, #198). Their script is not loaded; this is ours.
+   It sets the classes their scripts set on their own pages, and works the menu and the header on scroll. */
 (function () {
   var root = document.documentElement;
   root.classList.remove("no-js", "loading");
   root.classList.add("loaded");
   window.addEventListener("load", function () { root.classList.add("finished"); });
   document.addEventListener("DOMContentLoaded", function () {
-    if (window.jQuery) return; // their script ran and does all of this itself
     var toggle = document.querySelector(".jsNavToggle"), last = window.scrollY;
     if (toggle) toggle.addEventListener("click", function () {
       var open = root.classList.toggle("state-c-nav--nav-open");

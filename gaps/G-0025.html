@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Updating a product&#x27;s identity to an algorithm its hardware was not built for · Product Security Innovation Radar</title>
-<link rel="stylesheet" href="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/app.css?ver=0.0.1">
-<link rel="icon" href="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/ico/favicon.ico">
+<link rel="stylesheet" href="../host/theme.css">
+<link rel="icon" href="../host/favicon.ico">
 <link rel="stylesheet" href="../host/host.css">
 <link rel="stylesheet" href="../radar.css">
 </head>
@@ -75,7 +75,7 @@
 					<div class="c-header__nav">
 
 						<ul id="menu-main-nav" class="v-nav v-nav--level-0 v-nav--header"><li id="menu-item-123" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--home v-nav__item--123"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/">Home</a></li>
-<li id="menu-item-446" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--current v-nav__item--page v-nav__item--page-311 v-nav__item--446"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/" aria-current="page">Innovation</a></li>
+<li id="menu-item-446" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--current v-nav__item--page v-nav__item--page-311 v-nav__item--446"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/" aria-current="true">Innovation</a></li>
 <li id="menu-item-126" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--126"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/talent/">Talent</a></li>
 <li id="menu-item-125" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--125"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/resilience/">Resilience</a></li>
 <li id="menu-item-127" class="v-nav__item v-nav__item--type-custom v-nav__item--object-custom v-nav__item--127"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/#contact">Contact</a></li>
@@ -90,7 +90,7 @@
 
 	</header>
 <div class="c-main" id="main">
-<div class="radar"><header class="radar-top"><a class="radar-home" href="../index.html">Product Security Innovation Radar</a><nav aria-label="Radar"><ul><li><a href="../index.html">Radar</a></li><li><a href="../business-problems/index.html">Business problems</a></li><li><a href="../themes/index.html">Themes</a></li><li><a href="../policy/index.html">Regulations and standards</a></li><li><a href="../about.html">About</a></li></ul></nav></header><main><p class="radar-kicker">Research gap</p><h1>Updating a product&#x27;s identity to an algorithm its hardware was not built for</h1><div class="radar-lead"><p>A manufacturer cannot update a product in the field to an identity under a new algorithm that is as trustworthy as its factory identity when the product's hardware was not built for that algorithm.</p>
+<div class="radar"><header class="radar-top"><a class="radar-home" href="../index.html">Product Security Innovation Radar</a><nav aria-label="Radar"><ul><li><a href="../index.html" aria-current="page">Gaps</a></li><li><a href="../business-problems/index.html">Business problems</a></li><li><a href="../themes/index.html">Themes</a></li><li><a href="../policy/index.html">Regulations and standards</a></li><li><a href="../about.html">About</a></li></ul></nav></header><main><p class="radar-kicker">Research gap</p><h1>Updating a product&#x27;s identity to an algorithm its hardware was not built for</h1><div class="radar-lead"><p>A manufacturer cannot update a product in the field to an identity under a new algorithm that is as trustworthy as its factory identity when the product's hardware was not built for that algorithm.</p>
 </div><nav class="radar-contents" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#example">Example</a></li><li><a href="#what-this-enables">What this enables</a></li><li><a href="#what-is-known">What is known</a></li><li><a href="#current-assessment">Current assessment</a></li><li><a href="#references">References</a></li><li><a href="#further-reading">Further reading</a></li><li><a href="#neighbouring-gaps">Neighbouring gaps</a></li></ul></nav><div class="radar-cols"><div class="radar-text"><section class="radar-example"><h2 id="example">Example</h2><p>A maker of industrial network switches has about twenty-five thousand of them in customers' plants. Each switch has a factory identity: an elliptic-curve key that a secure element generated during production, with a certificate from the maker. Customers' networks use it to admit a switch and to tell the maker's switches from counterfeits.</p>
 <p>A large customer announces that from 2032 its plants will admit only devices with post-quantum identities. The secure element in the switch cannot generate or hold post-quantum keys. A firmware update could create a new key in the main processor and ask the maker for a certificate, signing the request with the old elliptic-curve key.</p>
 <p>The customer's security team finds two weaknesses. Malicious code that gets onto a switch could read the new key from ordinary memory and copy it to another device. And once the old algorithm is broken, anyone could sign such a request for a counterfeit switch as well. The maker can offer the customer a weaker identity or replace the board in every switch; otherwise its switches stay off the customer's network.</p>
@@ -180,7 +180,6 @@
 
 	</footer>
 </div>
-<script type="module" src="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/app.js?ver=0.0.1"></script>
 <script src="../host/host.js"></script>
 </body>
 </html>

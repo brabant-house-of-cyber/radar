@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A11 Autonomous security functions · Product Security Innovation Radar</title>
-<link rel="stylesheet" href="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/app.css?ver=0.0.1">
-<link rel="icon" href="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/ico/favicon.ico">
+<link rel="stylesheet" href="../host/theme.css">
+<link rel="icon" href="../host/favicon.ico">
 <link rel="stylesheet" href="../host/host.css">
 <link rel="stylesheet" href="../radar.css">
 </head>
@@ -75,7 +75,7 @@
 					<div class="c-header__nav">
 
 						<ul id="menu-main-nav" class="v-nav v-nav--level-0 v-nav--header"><li id="menu-item-123" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--home v-nav__item--123"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/">Home</a></li>
-<li id="menu-item-446" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--current v-nav__item--page v-nav__item--page-311 v-nav__item--446"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/" aria-current="page">Innovation</a></li>
+<li id="menu-item-446" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--current v-nav__item--page v-nav__item--page-311 v-nav__item--446"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/" aria-current="true">Innovation</a></li>
 <li id="menu-item-126" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--126"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/talent/">Talent</a></li>
 <li id="menu-item-125" class="v-nav__item v-nav__item--type-post_type v-nav__item--object-page v-nav__item--125"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/resilience/">Resilience</a></li>
 <li id="menu-item-127" class="v-nav__item v-nav__item--type-custom v-nav__item--object-custom v-nav__item--127"><a href="https://brabanthouseofcyber.test.tabs-spaces.dev/innovation/#contact">Contact</a></li>
@@ -90,7 +90,7 @@
 
 	</header>
 <div class="c-main" id="main">
-<div class="radar"><header class="radar-top"><a class="radar-home" href="../index.html">Product Security Innovation Radar</a><nav aria-label="Radar"><ul><li><a href="../index.html">Radar</a></li><li><a href="../business-problems/index.html">Business problems</a></li><li><a href="../themes/index.html">Themes</a></li><li><a href="../policy/index.html">Regulations and standards</a></li><li><a href="../about.html">About</a></li></ul></nav></header><main><p class="radar-kicker"><span class="radar-dot" style="background:var(--radar-cat-a)"></span>Capability area A11 · <a href="../categories/A.html">Secure product design</a></p><h1>Autonomous security functions</h1><div class="radar-lead"><p>Autonomous security functions are a product's own means of noticing that it is under attack or has been compromised, and of acting on that without waiting for a person, within limits set in its design. The actions range from containing an attack to recovering the product to a trusted state.</p>
+<div class="radar"><header class="radar-top"><a class="radar-home" href="../index.html">Product Security Innovation Radar</a><nav aria-label="Radar"><ul><li><a href="../index.html">Gaps</a></li><li><a href="../business-problems/index.html">Business problems</a></li><li><a href="../themes/index.html">Themes</a></li><li><a href="../policy/index.html">Regulations and standards</a></li><li><a href="../about.html">About</a></li></ul></nav></header><main><p class="radar-kicker"><span class="radar-dot" style="background:var(--radar-cat-a)"></span>Capability area A11 · <a href="../categories/A.html">Secure product design</a></p><h1>Autonomous security functions</h1><div class="radar-lead"><p>Autonomous security functions are a product's own means of noticing that it is under attack or has been compromised, and of acting on that without waiting for a person, within limits set in its design. The actions range from containing an attack to recovering the product to a trusted state.</p>
 </div><nav class="radar-contents" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#description">Description</a></li><li><a href="#what-is-known">What is known</a></li><li><a href="#relevant-technologies">Relevant Technologies</a></li><li><a href="#recent-developments-incidents">Recent Developments / Incidents</a></li><li><a href="#related-capability-areas">Related capability areas</a></li><li><a href="#references">References</a></li><li><a href="#gaps-in-this-area">Gaps in this area</a></li><li><a href="#gaps-that-touch-it">Gaps that touch it</a></li></ul></nav><div class="radar-cols"><div class="radar-text"><section><h2 id="description">Description</h2><p>Most of a product's security is meant to keep an attacker out. Autonomous security functions deal with an attacker who is trying to get past those defences, or already has. The product watches for signs of an attack, such as a run of wrong passwords, messages that should not be on its network, or software that has been changed. When it sees one, it acts by itself. It may refuse access for a while or cut off a part. It may also switch to a reduced mode, or restore software it can trust. A car on the road, a controller in a remote pumping station or a medical device in a patient's home often has no expert nearby, and may have no connection to one. Waiting for someone at the manufacturer or the customer to read an alert can take too long. Acting alone has its own cost. A product that locks out its user to stop an attack still leaves that user without service. In a machine, stopping a function can be dangerous. So the design sets limits on what the product may do by itself.</p>
 <p>The area calls on intrusion detection and response, the study of how a system recognises an attack and what it does next. It also calls on embedded and real-time software engineering, because the functions run on small devices with tight time limits. Functional safety contributes the safe and reduced modes a product can fall back to. For machines and vehicles, control engineering is needed to judge what an action does to the physical process. Risk analysis decides which actions the product may take, and in which situation.</p>
 </section><section><h2 id="what-is-known">What is known</h2><p>Systems that protect themselves have been studied for decades, and automatic response inside a product is still mostly research. Product standards require a few narrow functions of this kind, and warn about what can go wrong with them.</p>
@@ -195,7 +195,6 @@
 
 	</footer>
 </div>
-<script type="module" src="https://brabanthouseofcyber.test.tabs-spaces.dev/app/themes/brabanthouseofcyber/dist/app.js?ver=0.0.1"></script>
 <script src="../host/host.js"></script>
 </body>
 </html>
