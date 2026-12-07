@@ -30,13 +30,25 @@
 .radar a { color: var(--radar-ink); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .radar a:focus-visible, .radar summary:focus-visible { outline: 3px solid var(--radar-ink); outline-offset: 2px; }
 .radar h1 { margin: 10px 0 0; max-width: 900px; font-size: 2.1rem; line-height: 1.15; font-weight: 700; overflow-wrap: break-word; }
-/* The home page's opening, for a first visit: beside its heading where there is room, below it where not (#197). */
-.radar .radar-intro { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 48px; }
+/* The home page's opening, for a first visit (#197): beside its heading where there is room, below it where not.
+   Its first sentence is a lead, as on an entry's page; the text keeps a readable measure, and the ways in stand to
+   its right, the first of them, the likely first step, as a button. A rule ends the opening before the tool. */
+.radar .radar-intro { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 48px; padding-bottom: 28px;
+  margin-bottom: 24px; border-bottom: 1px solid var(--radar-line); }
 .radar .radar-intro h1 { flex: none; }
-.radar .radar-opening { flex: 1 1 420px; max-width: 760px; margin-top: 10px; }
-.radar .radar-opening p { margin: 0; }
-.radar .radar-opening ul { display: flex; flex-wrap: wrap; gap: 0 24px; list-style: none; margin: 4px 0 0; padding: 0; font-weight: 600; }
+.radar .radar-opening { flex: 1 1 760px; display: grid; grid-template-columns: minmax(0, 64ch) auto; gap: 0 56px;
+  align-items: start; margin-top: 10px; }
+.radar .radar-opening p { grid-column: 1; margin: 0; }
+.radar .radar-opening p:first-child { margin-bottom: 10px; font-size: 1.19rem; font-weight: 500; line-height: 1.45; }
+.radar .radar-opening ul { grid-column: 2; grid-row: 1 / span 2; display: flex; flex-direction: column; align-items: flex-start;
+  gap: 4px; list-style: none; margin: 0; padding: 0 0 0 28px; border-left: 1px solid var(--radar-line); font-weight: 600; }
 .radar .radar-opening li a { display: inline-flex; align-items: center; min-height: 44px; }
+.radar .radar-opening li:first-child a { padding: 0 18px; border-radius: 8px; background: var(--radar-ink); color: var(--radar-on-ink);
+  text-decoration: none; }
+@media (max-width: 900px) {
+  .radar .radar-opening { display: block; max-width: 64ch; }
+  .radar .radar-opening ul { margin-top: 18px; padding-left: 0; border-left: 0; }
+}
 .radar h2 { margin: 40px 0 10px; font-size: 1.3rem; line-height: 1.25; }
 .radar h3 { margin: 28px 0 8px; font-size: 1rem; }
 .radar p { margin: 0 0 14px; }
@@ -173,7 +185,7 @@
 
 @media (max-width: 600px) {
 .radar h1 { font-size: 1.6rem; }
-.radar .radar-lead { font-size: 1.06rem; }
+.radar .radar-lead, .radar .radar-opening p:first-child { font-size: 1.06rem; }
 .radar .radar-statement { padding: 16px; }
 .radar .radar-cols { margin-top: 28px; }
 .radar .radar-marks a { pointer-events: none; }
